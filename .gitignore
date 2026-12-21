@@ -1,0 +1,13 @@
+# tdiaz-ops local ignores (a42a5c)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.ruff_cache/
+*.log
+.mypy_cache/
